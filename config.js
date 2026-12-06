@@ -4,5 +4,5 @@
    Nie wpisuj tu linku do prywatnego pliku PDF.
 */
 window.STORE_CONFIG = {
-  checkoutUrl: ''
+  checkoutUrl: 'https://www.naffy.io/lukasz-rp3qw/nie-czekaj-do-pierwszego'
 };
